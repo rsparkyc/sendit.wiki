@@ -10,6 +10,10 @@ the spacecraft at Mercury. It follows the same steps as the
 then adds one burn. The game replays your plan automatically after edits; wait
 for replay and refinement to finish before judging the result.
 
+Want to skip ahead? [Open the finished flight](https://sendit.ryancaskey.com/#m=venus-to-mercury&p=UwICAOpiqHY4Cwbn9fDNQQAAAAAYioJBu73X2d982z0CB2VxdWF0b3IGOAsG5_XwzUHzm9xKMzNZQAAAAAAAaghBAAAAAADggEAAAAAAAAArQAAAAAAAAAAAAwAAAACswBJBAAAAAICc1kABAAAAAGCtT0HNzMzMzBx1QAAAAACAmtZAAAAAAAAYokABAAAAAAA4-EAAAAAAACh8QAAAAAAA4JVAAAAAAADAkkABAAAAAABAn0AAAAAAAAB0QAIAAABANQzoWuRAFyu3yipEeEABAOonq-s6_-8_Li8hT5cSjD-dAIGdgTotvwEFZWFydGgAQI5qbTpeakEyDzT5JBIVQAEAdCGZGJudxT_y4GU3PF_uPzuIc8-qAtG_AQVlYXJ0aA) in the game. The link
+was made with the current game version and may stop matching these steps
+after a physics update.
+
 ## 1. Choose the mission
 
 1. Open the **Mission** tab and select **10. Venus to Mercury**. If you
@@ -122,7 +126,8 @@ small: 191 m/s under the delta-v limit. If you move node #2 or change the
 target altitude, check the delta-v objective again.
 
 Use the timeline to scrub through the replay and **Events** to inspect the
-two closest approaches. **Copy share link** in Results saves a link to this
+two closest approaches. [This finished flight](https://sendit.ryancaskey.com/#m=venus-to-mercury&p=UwICAOpiqHY4Cwbn9fDNQQAAAAAYioJBu73X2d982z0CB2VxdWF0b3IGOAsG5_XwzUHzm9xKMzNZQAAAAAAAaghBAAAAAADggEAAAAAAAAArQAAAAAAAAAAAAwAAAACswBJBAAAAAICc1kABAAAAAGCtT0HNzMzMzBx1QAAAAACAmtZAAAAAAAAYokABAAAAAAA4-EAAAAAAACh8QAAAAAAA4JVAAAAAAADAkkABAAAAAABAn0AAAAAAAAB0QAIAAABANQzoWuRAFyu3yipEeEABAOonq-s6_-8_Li8hT5cSjD-dAIGdgTotvwEFZWFydGgAQI5qbTpeakEyDzT5JBIVQAEAdCGZGJudxT_y4GU3PF_uPzuIc8-qAtG_AQVlYXJ0aA) opens the
+same plan in the game. **Copy share link** in Results saves a link to this
 plan. If an objective fails, check the selected mission and site, dates, the
 Venus altitude and pass side, and the time of node #2; reset the mission and
 repeat the steps if necessary. A different site or transfer can need a

@@ -7,6 +7,10 @@ uses the transfer planner to make a complete flight. The game replays your
 plan automatically after edits; wait for replay and refinement to finish before
 judging the result.
 
+Want to skip ahead? [Open the finished flight](https://sendit.ryancaskey.com/#m=venus-flyby&p=UwICAOpiqHYe8xXq1YzKQQAAAABgbHVBu73X2d982z0CC3RhbmVnYXNoaW1hBh7zFerVjMpBuAW_dJhJXEAAAAAAAGoIQQAAAAAA4IBAAAAAAAAAK0AAAAAAAAAAAAMAAAAArMASQQAAAACAnNZAAQAAAABgrU9BzczMzMwcdUAAAAAAgJrWQAAAAAAAGKJAAQAAAAAAOPhAAAAAAAAofEAAAAAAAHylQAAAAAAAQJ9AAQAAAAAAQK9AAAAAAAAAdEABAAAAwN1nMNHgQORiV1OGBnNAAQAgqZ0QsO_vP9S9Bt9OJbC_dnuNpLgATT8BBWVhcnRo) in the game. The link
+was made with the current game version and may stop matching these steps
+after a physics update.
+
 ## 1. Choose the mission
 
 1. Open the **Mission** tab and select **7. Venus flyby**. If you already have
@@ -84,7 +88,8 @@ time objective measures time to the flyby, not the end of the replay.
 Values can vary slightly with rounding or game updates.
 
 Use the timeline to scrub through the replay and **Events** to inspect the
-closest approach. **Copy share link** in Results saves a link to this plan.
+closest approach. [This finished flight](https://sendit.ryancaskey.com/#m=venus-flyby&p=UwICAOpiqHYe8xXq1YzKQQAAAABgbHVBu73X2d982z0CC3RhbmVnYXNoaW1hBh7zFerVjMpBuAW_dJhJXEAAAAAAAGoIQQAAAAAA4IBAAAAAAAAAK0AAAAAAAAAAAAMAAAAArMASQQAAAACAnNZAAQAAAABgrU9BzczMzMwcdUAAAAAAgJrWQAAAAAAAGKJAAQAAAAAAOPhAAAAAAAAofEAAAAAAAHylQAAAAAAAQJ9AAQAAAAAAQK9AAAAAAAAAdEABAAAAwN1nMNHgQORiV1OGBnNAAQAgqZ0QsO_vP9S9Bt9OJbC_dnuNpLgATT8BBWVhcnRo) opens the
+same plan in the game. **Copy share link** in Results saves a link to this plan.
 If an objective fails, check the selected mission and site, dates, altitude,
 and flight length; reset the mission and repeat the steps if necessary. A
 different site or transfer can need a different launch and may not meet the
