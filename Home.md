@@ -8,6 +8,8 @@ again; you do not need to fly the spacecraft in real time.
 
 - [Venus flyby](https://github.com/rsparkyc/sendit/wiki/Venus-flyby): plan an Earth-to-Venus transfer, launch from
   Tanegashima, and refine the flyby.
+- [Venus to Mercury](https://github.com/rsparkyc/sendit/wiki/Venus-to-Mercury): fly past Venus, then add a
+  burn after the flyby and target Mercury.
 
 Open the game in a browser. To run it locally, see the
 [development instructions](https://github.com/rsparkyc/sendit#develop), then open the URL printed
