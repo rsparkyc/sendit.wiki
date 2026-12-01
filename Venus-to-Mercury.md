@@ -11,7 +11,7 @@ tutorial, then adds a separation and one probe burn. The game replays your
 plan automatically after edits; wait for replay and refinement to finish
 before judging the result.
 
-Want to skip ahead? [Open the finished flight](https://sendit.ryancaskey.com/#m=venus-to-mercury&p=UwICAOpiqHYW1dfvVjTMQQAAAAAYioJBu73X2d982z0CB2VxdWF0b3IGFtXX71Y0zEGjjw6vzMxbQAAAAAAAaghBAAAAAADggEAAAAAAAAArQAAAAAAAAAAAAwAAAACswBJBAAAAAICc1kABAAAAAGCtT0HNzMzMzBx1QAAAAACAmtZAAAAAAAAYokABAAAAAAA4-EAAAAAAACh8QAAAAAAA4JVAAAAAAADAkkABAAAAAABAn0AAAAAAAAB0QAMAAABAaAIBDeNAKykZnEgkdUABALY_u9tf_-8_T4N-bE1Mib8UyN6yj743vwEFZWFydGgBAAAAAAAY9UAAQGtE-Z16cEFddnBB93FDQAIAddFCBnVE6L9S_1yj8hnevyog_99G4tw_AQVlYXJ0aA) in the game. The link
+Want to skip ahead? [Open the finished flight](https://sendit.ryancaskey.com/#m=venus-to-mercury&p=UwICAOpiqHYW1dfvVjTMQQAAAAAYioJBu73X2d982z0CB2VxdWF0b3IGFtXX71Y0zEGjjw6vzMxbQAAAAAAAaghBAAAAAADggEAAAAAAAAArQAAAAAAAAAAAAwAAAACswBJBAAAAAICc1kABAAAAAGCtT0HNzMzMzBx1QAAAAACAmtZAAAAAAAAYokABAAAAAAA4-EAAAAAAACh8QAAAAAAA4JVAAAAAAADAkkABAAAAAABAn0AAAAAAAAB0QAMAAADAGAAEDeNAobiruUokdUABAJCRfKlf_-8_ggko7eVRib-wvVm3aqMuvwEFZWFydGgBAAAAAAAY9UAAAHgy1V-sbEHK_d_YG_VQQAIAU6TqwiQB47_DcbEJCefkv1mtUiCgD94_AQVlYXJ0aA) in the game. The link
 was made with the current game version (mission version 5) and may stop
 matching these steps after a physics or mission update.
 
@@ -54,7 +54,9 @@ the whole Earth–Venus–Mercury sequence.
 
 It settles on **2029-12-28**, **2030-06-15** and **2030-10-24**: departure
 C3 **20.33 km²/s²**, and a ballistic Venus pass at about **5,822 km**
-altitude that turns the path by **30.7°**. That is the plan to fly.
+altitude that turns the path by **30.7°**. Below the table it lists
+“Pass sides toward the next body …: **Venus 153.3°**”, the side of Venus
+the pass must take to head for Mercury. That is the plan to fly.
 
 ## 3. Find a transfer to Venus
 
@@ -87,74 +89,56 @@ The selected transfer departs **2029-12-28**, arrives at Venus
    the Centaur's departure burn of about **4,105 m/s** follows at
    T+10:53:11.
 2. Under **Refine to a flyby**, enter **5800** for altitude in km, set
-   **Pass** to **Retrograde**, and click **Refine**.
+   **Pass** to **Venus pass toward Mercury (chain, 153.3°)**, and click
+   **Refine**.
 
-![Refined Venus flyby at 5,800 km on the retrograde side](https://raw.githubusercontent.com/wiki/rsparkyc/sendit/images/mercury-refine.png)
+![Refined Venus flyby at 5,800 km on the chain's pass side](https://raw.githubusercontent.com/wiki/rsparkyc/sendit/images/mercury-refine.png)
 
-The replay now passes Venus at about **5,800 km** on 2030-06-14 at
-11.42 km/s. The retrograde side is the one that slows the spacecraft
-relative to the Sun, so Venus bends the path inward. But the **Retrograde**
-choice lies flat in the ecliptic, and the pass that leads to Mercury is
-tilted about 25° out of it; flown as it is, this path misses Mercury by
-millions of km, far more than the probe can fix.
+The replay now passes Venus at about **5,799 km** on 2030-06-14 at
+11.42 km/s. The pass is on the side that slows the spacecraft relative to
+the Sun, so Venus bends the path inward, and it is tilted about 27° from the
+plain **Retrograde** choice, which lies in the ecliptic and would miss
+Mercury by millions of km. **Pass → Angle…** accepts any side in degrees if
+you want to experiment.
 
-## 5. Tilt the Venus pass
-
-The tilt comes from a tiny out-of-plane change to the departure, then a
-retarget that keeps the new side.
-
-1. Click **Close planner**. In **Nodes**, select node #1. Its **Normal**
-   delta-v reads about **-55.6435** m/s. Type **-53.95** and press Enter.
-2. With node #1 still selected, click **Target flyby…**. Set **Body** to
-   **Venus**, enter **5800** for altitude, set **Pass** to **Keep current
-   side**, and click **Target this flyby**.
-
-![Venus pass retargeted to 5,800 km, keeping the tilted side](https://raw.githubusercontent.com/wiki/rsparkyc/sendit/images/mercury-venus.png)
-
-The result again reports **5,800 km** at Venus (2030-06-14 23:54 UTC,
-11.42 km/s); the departure burn is now 4,122.9 m/s. That 1.7 m/s sideways
-nudge at Earth moves the pass by thousands of km at Venus, and the path
-after Venus now runs close to Mercury. The value matters to a few
-hundredths of a m/s: -53.9 or -54.0 leave too large a miss.
-
-## 6. Separate and aim the probe at Mercury
+## 5. Separate and aim the probe at Mercury
 
 1. Click **Close planner**. Click **✂ Separation at cursor**, type
    **T+1d** in its time field and press Enter. The Centaur is dropped a day
    after the departure (with 1,208 kg of propellant left), and later burns
    are flown by the probe.
-2. Click **+ Node at cursor**, type **T+200d** in the new node's **Time**
-   field and press Enter. Node #2 belongs to the spacecraft (**SC**).
+2. Click **+ Node at cursor**, type **T+174d** in the new node's **Time**
+   field and press Enter. Node #2 belongs to the spacecraft (**SC**), about
+   five days after Venus.
 3. With node #2 selected, click **Target flyby…**. Set **Body** to
    **Mercury**, enter **1000** for altitude, leave **Keep current side**,
    and click **Target this flyby**.
 
 ![Target flyby result: the probe trim aimed at Mercury at 1,000 km](https://raw.githubusercontent.com/wiki/rsparkyc/sendit/images/mercury-target.png)
 
-The corrector turns node #2 into a probe burn of **56.1 m/s** at
-T+199d 23:51 (2030-07-16), and reports a replayed closest approach to
-Mercury of **1,000 km** on **2030-10-24 21:51 UTC**, at **10.90 km/s**.
-Its first attempts report “not converged”, then a restart converges; judge
-the flight by the final result.
+The corrector turns node #2 into a probe burn of **98.4 m/s** at
+T+173d 23:52, and reports a replayed closest approach to Mercury of
+**1,000 km** on **2030-10-23 19:14 UTC**, at **11.07 km/s**. Its first
+attempt reports “not converged”, then a restart converges; judge the flight
+by the final result.
 
-## 7. Check the mission
+## 6. Check the mission
 
 Click **Close planner**, then open **Results**. The top bar should say
 **Mission complete**, and all three objective checks should be green.
 
 ![Results showing mission complete and all three objectives satisfied](https://raw.githubusercontent.com/wiki/rsparkyc/sendit/images/mercury-results.png)
 
-For this example, the replay shows Venus at **5,800 km**, then Mercury at
-**1,000 km** and **10.90 km/s**. Total delta-v is **13,578.7 m/s** (9,400
-m/s ascent plus 4,179 m/s flown) of the **13,920** allowed, and Mercury is
-reached after **300.89 days** of 346. That is just under the reference
-solution (13,585 m/s, 300.9 days), for a score of 10,001. The probe uses
-only 56 m/s of its 484 m/s. Values can vary slightly with game updates.
+For this example, the replay shows Venus at **5,799 km**, then Mercury at
+**1,000 km** and **11.07 km/s**. Total delta-v is **13,621.1 m/s** (9,400
+m/s ascent plus 4,221 m/s flown) of the **13,920** allowed, and Mercury is
+reached after **299.78 days** of 346. Against the reference solution
+(13,585 m/s, 300.9 days) that scores 10,004. The probe uses 98 m/s of its
+484 m/s and keeps 385 m/s. Values can vary slightly with game updates.
 
 Use the timeline to scrub through the replay and **Events** to inspect the
-two closest approaches. [This finished flight](https://sendit.ryancaskey.com/#m=venus-to-mercury&p=UwICAOpiqHYW1dfvVjTMQQAAAAAYioJBu73X2d982z0CB2VxdWF0b3IGFtXX71Y0zEGjjw6vzMxbQAAAAAAAaghBAAAAAADggEAAAAAAAAArQAAAAAAAAAAAAwAAAACswBJBAAAAAICc1kABAAAAAGCtT0HNzMzMzBx1QAAAAACAmtZAAAAAAAAYokABAAAAAAA4-EAAAAAAACh8QAAAAAAA4JVAAAAAAADAkkABAAAAAABAn0AAAAAAAAB0QAMAAABAaAIBDeNAKykZnEgkdUABALY_u9tf_-8_T4N-bE1Mib8UyN6yj743vwEFZWFydGgBAAAAAAAY9UAAQGtE-Z16cEFddnBB93FDQAIAddFCBnVE6L9S_1yj8hnevyog_99G4tw_AQVlYXJ0aA) opens the same plan in
+two closest approaches. [This finished flight](https://sendit.ryancaskey.com/#m=venus-to-mercury&p=UwICAOpiqHYW1dfvVjTMQQAAAAAYioJBu73X2d982z0CB2VxdWF0b3IGFtXX71Y0zEGjjw6vzMxbQAAAAAAAaghBAAAAAADggEAAAAAAAAArQAAAAAAAAAAAAwAAAACswBJBAAAAAICc1kABAAAAAGCtT0HNzMzMzBx1QAAAAACAmtZAAAAAAAAYokABAAAAAAA4-EAAAAAAACh8QAAAAAAA4JVAAAAAAADAkkABAAAAAABAn0AAAAAAAAB0QAMAAADAGAAEDeNAobiruUokdUABAJCRfKlf_-8_ggko7eVRib-wvVm3aqMuvwEFZWFydGgBAAAAAAAY9UAAAHgy1V-sbEHK_d_YG_VQQAIAU6TqwiQB47_DcbEJCefkv1mtUiCgD94_AQVlYXJ0aA) opens the same plan in
 the game. **Copy share link** in Results saves a link to your own plan. If
 an objective fails, check the selected mission and site, the dates, the
-Venus altitude and side, the Normal value on node #1 and the time of node
-#2; reset the mission and repeat the steps if necessary. A different site
+Venus altitude and side, and the time of node #2; reset the mission and repeat the steps if necessary. A different site
 needs a different launch and may not meet the same limits.
